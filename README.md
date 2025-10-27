@@ -1,1 +1,1 @@
-# Python_intermediate_level
+This repo contain the intermeidate level code with notes.
